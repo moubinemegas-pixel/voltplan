@@ -1,0 +1,20 @@
+# Environnements locaux et caches
+.venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.gitignore
+
+# Secrets : jamais dans l'image (utilisez VOLTPLAN_USERS ou un volume)
+.streamlit/secrets.toml
+.streamlit/secrets.toml.bak
+
+# Fichiers de travail
+tests/
+_*
+*.pdf
+*.xlsx
+*.log
+.env
